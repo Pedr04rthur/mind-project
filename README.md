@@ -1,111 +1,77 @@
-# 🧠 MindCare
+# MindCare (MindProject)
 
-> Plataforma digital para acompanhamento e gestão de saúde mental, conectando pacientes e profissionais de forma simples, segura e eficiente.
+Plataforma web para acompanhamento de saúde mental: registro de humor, agenda de consultas e apoio ao prontuário clínico.
 
----
+## Equipe
 
-## 📖 Sobre o Projeto
+| Nome | Papel |
+|------|--------|
+| Pedro Lucas Silva Batista | Gerente de Projeto / Scrum Master |
+| Pedro Arthur de Holanda Nery | Desenvolvedor Frontend |
+| Daniel Lucas Alves da Silva | Desenvolvedor Backend |
 
-O MindCare é uma plataforma desenvolvida para auxiliar o acompanhamento contínuo de pacientes em tratamento psicológico e psiquiátrico.
+## Stack
 
-A proposta do sistema é reduzir a dependência exclusiva dos relatos realizados durante as consultas, permitindo que informações importantes sobre o estado emocional do paciente sejam registradas ao longo do tempo. Dessa forma, os profissionais de saúde podem ter uma visão mais completa da evolução de cada pessoa e oferecer um acompanhamento mais preciso.
-
-Além do monitoramento emocional, a plataforma também oferece recursos para gerenciamento de consultas, prontuários clínicos e orientações terapêuticas, centralizando informações importantes em um único ambiente.
-
----
-
-## 🎯 Objetivos
-
-- Facilitar o acompanhamento contínuo da saúde mental dos pacientes;
-- Permitir o registro diário de humor e emoções;
-- Auxiliar profissionais na análise da evolução emocional dos pacientes;
-- Organizar consultas e atendimentos;
-- Centralizar informações clínicas de forma segura;
-- Garantir rastreabilidade e proteção de dados sensíveis.
-
----
-
-## ✨ Principais Funcionalidades
-
-### 👤 Área do Paciente
-
-- Registro diário de humor;
-- Histórico de registros emocionais;
-- Consulta de agendamentos;
-- Visualização de orientações e prescrições.
-
-### 🧠 Área dos Profissionais
-
-- Acompanhamento da evolução emocional dos pacientes;
-- Registro de prontuários;
-- Gestão de consultas;
-- Emissão de orientações terapêuticas.
-
-### 🏢 Área Administrativa
-
-- Cadastro de pacientes;
-- Controle de agenda;
-- Organização do fluxo de atendimentos.
-
-### 🔒 Segurança e Auditoria
-
-- Controle de acesso por perfil de usuário;
-- Registro de ações importantes no sistema;
-- Proteção de dados sensíveis em conformidade com a LGPD.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-### Backend
-
-- Python
-- Django
-
-### Frontend
-
-- HTML5
-- CSS3
-
-### Banco de Dados
-
-- PostgreSQL
-
-### Ferramentas
-
-- Git
-- GitHub
-- Docker
-
----
-
-## 🏗️ Arquitetura da Solução
+| Camada | Tecnologia |
+|--------|------------|
+| Frontend | React, TypeScript, Vite |
+| Backend | Java, Spring Boot |
+| Banco | PostgreSQL |
+| Auth | JWT + refresh token (cookie) |
+| Testes | Vitest / Testing Library (front); JUnit / Mockito (back) |
 
 ```text
-Paciente
-    │
-    ▼
-Interface Web
-(HTML + CSS)
-    │
-    ▼
-Django
-    │
-    ▼
-PostgreSQL
+Cliente (React/TS)
+        │
+        ▼
+   API Spring Boot
+        │
+        ▼
+    PostgreSQL
 ```
 
----
+## O que demonstrar com segurança
 
-## 🌱 Visão do Projeto
+- Login por perfil (paciente, profissional, recepção)
+- Cadastro / listagem de pacientes (recepção)
+- Registro diário de humor + bloqueio de duplicata no mesmo dia
+- Agendamento de consulta e prevenção de conflito de horário
+- Cancelar / reagendar e agenda do dia
 
-O MindProject busca tornar o acompanhamento em saúde mental mais contínuo, organizado e baseado em informações registradas ao longo do tempo, contribuindo para uma melhor tomada de decisão por parte dos profissionais e para uma experiência mais acolhedora para os pacientes.
+## Dívidas conhecidas (não abrir na demo)
 
----
+- Triagem: interface existe; API/persistência ainda incompleta
+- Alertas de humor e auditoria LGPD (`LogExclusoes`): previstos; não fechar como prontos
+- Relatórios operacionais e alguns fluxos de profissional ainda em evolução
 
-## 👨‍💻 Equipe
+## Como subir (resumo)
 
-- Pedro Arthur de Holanda Nery
-- Pedro Lucas Silva Batista
-- Daniel Lucas Alves da Silva
-- Suetone Carneiro de Andrade Neto
+```bash
+# Backend
+cd backend
+mvn spring-boot:run
+
+# Frontend
+cd frontend
+npm ci
+npm run dev
+```
+
+Credenciais de demo: use as contas já carregadas no ambiente local do time (anote no roteiro da apresentação).
+
+## Testes
+
+```bash
+# Backend
+cd backend && mvn test
+
+# Frontend
+cd frontend && npm run test:run
+```
+
+## Documentação útil
+
+- `APRESENTACAO_DEMO.md` — roteiro da demo e fala de amanhã
+- `backend/routes.md` — rotas da API
+- `backend/tests.md` — casos de teste do backend
+- `frontend/tests/CASOS_DE_TESTE.md` — casos de teste do frontend
