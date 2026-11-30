@@ -1,9 +1,16 @@
 
 
-# MindCare
+# MindCare 🧠
+Plataforma digital para acompanhamento e gestão de saúde mental, conectando pacientes e profissionais de forma simples, segura e eficiente.
 
-  Plataforma web para acompanhamento de saúde mental:<br />
-  registro de humor, agenda de consultas e apoio ao prontuário clínico.
+
+## Sobre o Projeto
+
+O MindCare é uma plataforma desenvolvida para auxiliar o acompanhamento contínuo de pacientes em tratamento psicológico e psiquiátrico.
+
+A proposta do sistema é reduzir a dependência exclusiva dos relatos realizados durante as consultas, permitindo que informações importantes sobre o estado emocional do paciente sejam registradas ao longo do tempo. Dessa forma, os profissionais de saúde podem ter uma visão mais completa da evolução de cada pessoa e oferecer um acompanhamento mais preciso.
+
+Além do monitoramento emocional, a plataforma também oferece recursos para gerenciamento de consultas, prontuários clínicos e orientações terapêuticas, centralizando informações importantes em um único ambiente.
 
 
 ## Tecnologias
